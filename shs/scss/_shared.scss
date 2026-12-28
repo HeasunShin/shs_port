@@ -1,16 +1,48 @@
-@use 'mixins';
+@use "mixins";
 
 // ==========================================================================
 // 태블릿+모바일 완전 중복 - 별 위치값 (pc와는 값이 다름)
 // ==========================================================================
 @include mixins.mo-common {
   .star {
-    &:nth-child(1) { top: -40%; right: -80%; left: initial; animation-duration: 2.6s; }
-    &:nth-child(2) { top: -20%; right: -50%; left: initial; animation-delay: 0.3s; animation-duration: 2.2s; }
-    &:nth-child(3) { top: 0; right: 85%; left: initial; animation-delay: 0.6s; animation-duration: 2s; }
-    &:nth-child(4) { top: 20%; right: -15%; animation-delay: 0.8s; animation-duration: 2.8s; }
-    &:nth-child(5) { top: 40%; right: 54%; animation-delay: 1.5s; animation-duration: 2.5s; }
-    &:nth-child(6) { top: 60%; right: 12%; animation-delay: 2s; animation-duration: 2s; }
+    &:nth-child(1) {
+      top: -40%;
+      right: -80%;
+      left: initial;
+      animation-duration: 2.6s;
+    }
+    &:nth-child(2) {
+      top: -20%;
+      right: -50%;
+      left: initial;
+      animation-delay: 0.3s;
+      animation-duration: 2.2s;
+    }
+    &:nth-child(3) {
+      top: 0;
+      right: 85%;
+      left: initial;
+      animation-delay: 0.6s;
+      animation-duration: 2s;
+    }
+    &:nth-child(4) {
+      top: 20%;
+      right: -15%;
+      animation-delay: 0.8s;
+      animation-duration: 2.8s;
+    }
+    &:nth-child(5) {
+      top: 40%;
+      right: 54%;
+      animation-delay: 1.5s;
+      animation-duration: 2.5s;
+    }
+    &:nth-child(6) {
+      top: 60%;
+      right: 12%;
+      animation-delay: 2s;
+      animation-duration: 2s;
+    }
   }
 }
 
@@ -18,8 +50,13 @@
 // 태블릿+모바일 완전 중복 - 햄버거 메뉴 뼈대 (크기/폰트는 각 breakpoint에서 override)
 // ==========================================================================
 @include mixins.mo-common {
-  #wrap { display: none; }
-  html, body { overflow-x: hidden; }
+  #wrap {
+    display: none;
+  }
+  html,
+  body {
+    overflow-x: hidden;
+  }
   #mo_wrap {
     overflow: hidden;
     position: relative;
@@ -29,8 +66,6 @@
     width: 100%;
     height: 70px;
     position: fixed;
-    top: 2%;
-    right: 0.5%;
     z-index: 999999;
   }
   .ham {
@@ -53,31 +88,42 @@
     top: 0;
     right: 0;
     display: none;
+    padding-top: 70px;
+    box-shadow: -2px 0px 10px greenyellow;
   }
   .ham_text_wrap {
     width: 100%;
-    height: 70vh;
-    margin-top: 150px;
 
-    > a { display: block; }
+    > a {
+      display: block;
+    }
   }
   .ham_menu {
     width: 100%;
     color: greenyellow;
     text-align: center;
-
-    &:nth-child(1), &:nth-child(4) { line-height: 40px; }
+    margin-top: 50px;
   }
   section {
-    width: 100vw;
+    width: 100%;
     overflow: hidden;
     box-sizing: border-box;
+    padding: 20px;
   }
-  .bg_top_mo { width: 100%; height: 100vh; position: relative; }
-  .sub_topic_mo { width: 100%; height: 25px; font-size: 1rem; color: white; text-align: center; }
+  .bg_top_mo {
+    width: 100%;
+    position: relative;
+  }
+  .sub_topic_mo {
+    width: 100%;
+    height: 25px;
+    font-size: 1rem;
+    color: white;
+    text-align: center;
+  }
   .main_menu_wrap_mo {
     width: 100%;
-    height: 160px;
+    // height: 160px;
     font-size: 1.2rem;
     text-align: center;
     line-height: 2rem;
@@ -87,11 +133,13 @@
   .main_menu_mo > a {
     color: white;
     display: block;
-    &:hover { color: greenyellow; }
+    &:hover {
+      color: greenyellow;
+    }
   }
   .name_wrap_mo {
     width: 100%;
-    height: 5%;
+    // height: 5%;
     font-size: 1rem;
     text-align: center;
     color: white;
@@ -122,13 +170,17 @@
   animation: animate 2.6s linear infinite;
 
   &::before {
-    content: '';
+    content: "";
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
     width: 300px;
     height: 1px;
-    background: linear-gradient(90deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0));
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.8),
+      rgba(255, 255, 255, 0)
+    );
   }
 }
 
@@ -159,12 +211,17 @@
 }
 
 @keyframes bounce {
-  0%, 100% { transform: translate(0); }
-  50% { transform: translateY(-10px); }
+  0%,
+  100% {
+    transform: translate(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
 .arrow-down::before {
-  content: '\2304';
+  content: "\2304";
   font-style: normal;
   font-size: 20px;
   line-height: 0;
@@ -175,8 +232,12 @@
 // 공통 keyframes + delay 패턴만 통합, font-size 등 크기값은 각 breakpoint에서 지정
 // ==========================================================================
 @keyframes port_stroke {
-  0% { stroke-dashoffset: 750; }
-  70% { fill: black; }
+  0% {
+    stroke-dashoffset: 750;
+  }
+  70% {
+    fill: black;
+  }
   100% {
     stroke-dashoffset: 0;
     fill: black;
@@ -208,8 +269,12 @@
 // keyframes 중복이 있어 통합
 // ==========================================================================
 @keyframes stroke {
-  0% { stroke-dashoffset: 750; }
-  70% { fill: black; }
+  0% {
+    stroke-dashoffset: 750;
+  }
+  70% {
+    fill: black;
+  }
   100% {
     stroke-dashoffset: 0;
     fill: black;
@@ -224,8 +289,12 @@
 }
 
 @keyframes sub_stroke {
-  0% { stroke-dashoffset: 750; }
-  70% { fill: black; }
+  0% {
+    stroke-dashoffset: 750;
+  }
+  70% {
+    fill: black;
+  }
   100% {
     stroke-dashoffset: 0;
     fill: black;

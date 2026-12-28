@@ -235,9 +235,12 @@ main.main section.introduce .inner .content-area .left-content .left-content-dow
 }
 main.main section.introduce .inner .content-area .left-content .left-content-down .profile .button-wrap {
   margin-top: 0;
+  display: flex;
+  flex-wrap: wrap;
 }
 main.main section.introduce .inner .content-area .left-content .left-content-down .profile .button-wrap .button {
   color: #e4e2dc;
+  min-width: 100px;
 }
 main.main section.introduce .inner .content-area .right-content {
   width: 70%;

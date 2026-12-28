@@ -276,8 +276,11 @@ main.main {
               }
               .button-wrap {
                 margin-top: 0;
+                display: flex;
+                flex-wrap: wrap;
                 .button {
                   color: $color-main-light;
+                  min-width: 100px;
                 }
               }
             }

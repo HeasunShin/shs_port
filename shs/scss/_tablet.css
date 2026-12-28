@@ -1,35 +1,38 @@
 @media (max-width: 1279px) and (min-width: 681px) {
+  .ham_wrap {
+    width: 100%;
+  }
+  .ham_wrap .ham {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
   .ham_menu_wrap {
     width: 30%;
   }
-
-  .ham_menu {
-    height: 100px;
-    font-size: 1.2rem;
+  .ham_menu_wrap .ham_menu {
+    font-size: 1rem;
   }
 
   .in_box {
-    width: 90%;
-    height: 90%;
-    margin: 5% auto;
+    margin: auto;
     position: relative;
+    padding: 20px;
   }
 
-  .moon_mo {
+  .bg_top_mo .moon_mo {
     width: 480px;
     height: 480px;
     rotate: 5deg;
     margin: 0 auto;
   }
-
-  .topic_menu {
+  .bg_top_mo .topic_menu {
     width: 100%;
     overflow: hidden;
-    position: absolute;
-    bottom: 0;
+    margin-top: 50px;
   }
-
-  .topic_mo {
+  .bg_top_mo .topic_menu .topic_mo {
     width: 100%;
     height: 50px;
     font-size: 2.5rem;
@@ -38,30 +41,30 @@
     line-height: 3rem;
     text-align: center;
   }
-
-  .main_menu_wrap_mo {
+  .bg_top_mo .topic_menu .main_menu_wrap_mo {
     margin-top: 5%;
+  }
+  .bg_top_mo .topic_menu .main_menu_wrap_mo .main_menu_mo {
+    margin-top: 5px;
+  }
+  .bg_top_mo .topic_menu .name_wrap_mo {
+    margin-top: 20px;
   }
 
   .information_mo {
     width: 100%;
-    height: 700px;
   }
-
-  .content_mo {
+  .information_mo .in_box .content_mo {
     width: 100%;
-    height: 100px;
     font-size: 2rem;
     line-height: 100px;
     text-align: center;
     -webkit-text-stroke: 1px white;
     letter-spacing: 4px;
   }
-
-  .i_box_mo {
+  .information_mo .in_box .i_box_mo {
     display: block;
     width: 200px;
-    height: 35px;
     line-height: 35px;
     background: white;
     color: black;
@@ -71,29 +74,25 @@
     font-weight: 600;
     text-align: center;
   }
-
-  .info_out_box_wrap_mo {
+  .information_mo .in_box .info_out_box_wrap_mo {
     width: 100%;
-    height: 500px;
-    position: relative;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
   }
-
-  .info_out_box_mo {
-    width: 90%;
-    max-width: 350px;
+  .information_mo .in_box .info_out_box_mo {
     border-radius: 10px;
     text-align: left;
     font-weight: 300;
     overflow: hidden;
     margin: 0 auto 10px;
+    line-height: 1.6;
   }
-
-  .info_mo {
+  .information_mo .in_box .info_mo {
     width: 100%;
     height: 100%;
   }
-
-  .info_name_mo {
+  .information_mo .in_box .info_name_mo {
     width: 100%;
     height: 40px;
     font-size: 1.2rem;
@@ -101,9 +100,11 @@
     font-weight: 900;
     color: greenyellow;
   }
-
-  .per_info_text_mo,
-.per_info_text_mo_2 {
+  .information_mo .in_box .info_name_mo.keyword {
+    text-align: center;
+  }
+  .information_mo .in_box .per_info_text_mo,
+.information_mo .in_box .per_info_text_mo_2 {
     font-size: 0.8rem;
     color: white;
   }
@@ -145,73 +146,104 @@
     color: white;
   }
 
-  .per_port_wrap_mo {
+  .per_port .in_box .per_port_wrap_mo {
     width: 100%;
-    height: 1600px;
   }
-
-  .port_content_mo {
+  .per_port .in_box .per_port_wrap_mo .port_content_mo {
     width: 100%;
-    height: 120px;
     color: white;
     text-align: center;
-    font-size: 2rem;
+    font-size: 3rem;
     letter-spacing: 4px;
     -webkit-text-stroke: 1px white;
   }
-
-  .port_svg_mo {
+  .per_port .in_box .per_port_wrap_mo .port_svg_mo {
     margin-bottom: 7%;
   }
-  .port_svg_mo text {
+  .per_port .in_box .per_port_wrap_mo .port_svg_mo text {
     font-size: 2.3rem;
     stroke-width: 1px;
     stroke: white;
     fill: transparent;
   }
-
-  .per_port_box_mo {
-    width: 98%;
+  .per_port .in_box .per_port_wrap_mo .port_main_text {
+    height: auto;
+    margin-top: 30px;
+    color: greenyellow;
+    text-align: center;
+    font-size: 1.8rem;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_port_box_mo {
+    margin-top: 30px;
     overflow: hidden;
     position: relative;
-    margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
+    gap: 10px;
   }
-
-  .port_mo_wrap {
-    width: 48%;
-    height: 600px;
+  .per_port .in_box .per_port_wrap_mo .port_mo_wrap {
+    width: calc((100% - 20px) / 3);
     padding: 5px;
     overflow: hidden;
     position: relative;
     margin-top: 15px;
-    border: 3px solid white;
+    border: 1px solid white;
     box-sizing: border-box;
-    border-radius: 5px;
+    border-radius: 10px;
   }
-
-  .port_mo_img_wrap {
+  .per_port .in_box .per_port_wrap_mo .port_mo_img_wrap {
     width: 100%;
-    height: 300px;
+    height: 200px;
     overflow: hidden;
     border-radius: 10px 10px 0 0;
   }
-
-  .per_mo_text_box {
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box {
     width: 100%;
     height: auto;
-    min-height: 284px;
-    padding: 15px;
+    padding: 10px;
     background: white;
     text-align: center;
     border-radius: 0 0 10px 10px;
     border-top: 1px solid lightgrey;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
   }
-  .per_mo_text_box button {
-    width: 100px;
-    height: 35px;
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .site_name_mo {
+    width: 100%;
+    font-size: 1.3rem;
+    font-weight: 900;
+    padding-left: 5px;
+    box-sizing: border-box;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .site_line_mo {
+    width: 70%;
+    height: 2px;
+    background: greenyellow;
+    margin: 5px auto;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .ver_mo {
+    width: 100%;
+    font-size: 0.8rem;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .site_lang_mo {
+    width: 100%;
+    font-size: 0.7rem;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .site_info_mo {
+    width: 100%;
+    font-size: 0.85rem;
+    margin-top: 1.5%;
+    font-weight: 600;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box .site_period_mo {
+    width: 100%;
+    font-size: 0.7rem;
+  }
+  .per_port .in_box .per_port_wrap_mo .per_mo_text_box button {
+    height: 30px;
+    padding: 0 8px;
     background: greenyellow;
     margin-top: 1.5%;
     color: black;
@@ -222,107 +254,59 @@
     font-weight: 600;
   }
 
-  .site_name_mo {
+  .tp_wrap_mo .in_box .port_main_text {
     width: 100%;
-    font-size: 1.3rem;
-    font-weight: 900;
-    padding-left: 5px;
-    box-sizing: border-box;
-  }
-
-  .site_line_mo {
-    width: 70%;
-    height: 2px;
-    background: greenyellow;
-    margin: 5px auto;
-  }
-
-  .ver_mo {
-    width: 100%;
-    height: 35px;
-    font-size: 0.8rem;
-    line-height: 50px;
-    margin-bottom: 10px;
-  }
-
-  .site_lang_mo {
-    width: 100%;
-    height: 15px;
-    font-size: 0.7rem;
-  }
-
-  .site_info_mo {
-    width: 100%;
-    height: 40px;
-    font-size: 0.9rem;
-    margin-top: 1.5%;
-    font-weight: 600;
-  }
-
-  .site_period_mo {
-    width: 100%;
-    height: 20px;
-    font-size: 0.7rem;
-  }
-
-  .port_main_text {
-    width: 100%;
-    height: 100px;
     font-size: 1.8rem;
     text-align: center;
     color: greenyellow;
     margin-top: 3%;
   }
-
-  .team_con_mo {
-    width: 98%;
-    margin: 0 auto;
-    height: 600px;
-    margin-bottom: 15px;
+  .tp_wrap_mo .in_box .team_con_mo {
+    margin-top: 30px;
     display: flex;
-    flex-wrap: wrap;
     gap: 10px;
     justify-content: space-between;
+    align-items: center;
   }
-
-  .round_mo {
+  .tp_wrap_mo .in_box .round_mo {
+    height: 400px;
     overflow: hidden;
-    width: 50%;
-    height: 600px;
+    width: 35%;
     border: 3px solid white;
     border-radius: 5px;
     padding: 5px;
     box-sizing: border-box;
   }
-
-  .team_info_wrap {
-    width: 48%;
+  .tp_wrap_mo .in_box .team_info_wrap {
+    width: 65%;
     height: auto;
-    min-height: 600px;
     position: relative;
   }
-  .team_info_wrap > img {
-    width: 90%;
+  .tp_wrap_mo .in_box .team_info_wrap > img {
+    width: 460px;
     height: auto;
-    max-height: 60%;
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -55%) rotate(90deg);
+    transform: translate(-50%, -50%) rotate(90deg);
   }
-
-  .team_con_text_mo {
+  .tp_wrap_mo .in_box .team_con_text_mo {
     width: 100%;
-    height: 200px;
     position: static;
     top: 50%;
     margin-top: 20px;
     font-size: 0.9rem;
     color: white;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
   }
-
-  .team_con_mo button {
+  .tp_wrap_mo .in_box .team_con_text_mo .site_name_mo {
+    font-size: 1.5em;
+    font-weight: 600;
+  }
+  .tp_wrap_mo .in_box .team_con_mo button {
     width: 100px;
     height: 35px;
     background: white;
